@@ -1,0 +1,13 @@
+{
+  "name": "csvstat-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "CSV column statistics printer for the terminal",
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/"
+  },
+  "author": "Cole Sutton",
+  "license": "MIT"
+}
